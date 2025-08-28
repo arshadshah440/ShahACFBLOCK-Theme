@@ -1,0 +1,30 @@
+{
+    "name": "acf/hero-section",
+    "title": "Hero Section",
+    "description": "A custom hero section block with background image, heading, sub-heading, description and button.",
+    "category": "formatting",
+    "icon": "align-wide",
+    "keywords": ["hero", "section", "banner", "heading"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "template.php",
+        "renderCallback": "shahacfblocks_render_hero_section_block"
+    },
+    "supports": {
+        "align": true,
+        "mode": false,
+        "jsx": true
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "heading": "Welcome to Our Site",
+                "sub_heading": "Discover Amazing Things",
+                "description": "This is a sample hero section with all the features you requested.",
+                "button_text": "Learn More",
+                "button_url": "#"
+            }
+        }
+    }
+}

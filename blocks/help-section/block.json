@@ -1,0 +1,48 @@
+{
+    "name": "acf/help-section",
+    "title": "How You Can Help",
+    "description": "A section with heading, call-to-action button, and interactive cards for ways to help.",
+    "category": "formatting",
+    "icon": "heart",
+    "keywords": ["help", "donate", "volunteer", "cards", "call-to-action"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "template.php",
+        "renderCallback": "shahacfblocks_render_help_section_block"
+    },
+    "supports": {
+        "align": true,
+        "mode": false,
+        "jsx": true
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "heading": "How You Can Help",
+                "button_text": "See All Ways to Help",
+                "button_url": "#",
+                "help_cards": [
+                    {
+                        "card_title": "Donate",
+                        "card_description": "Fuel critical services for local children.",
+                        "card_image": null,
+                        "card_link": "#"
+                    },
+                    {
+                        "card_title": "Volunteer",
+                        "card_description": "Lend your skills, join our child-safety network.",
+                        "card_image": null,
+                        "card_link": "#"
+                    },
+                    {
+                        "card_title": "Corporate Partnerships",
+                        "card_description": "Align your brand with proven impact.",
+                        "card_image": null,
+                        "card_link": "#"
+                    }
+                ]
+            }
+        }
+    }
+}

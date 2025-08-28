@@ -1,0 +1,295 @@
+/* Help Section Block Styles */
+.help-section {
+    padding: 4rem 0;
+    background: #ffffff;
+}
+
+.help-section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+/* Left Section: Heading and Button */
+.help-section-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.help-heading {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2D3748;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.help-cta-button {
+    display: inline-block;
+    background: #2D3748;
+    color: #ffffff;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    align-self: flex-start;
+}
+
+.help-cta-button:hover {
+    background: #1A202C;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45, 55, 72, 0.3);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Right Section: Help Cards */
+.help-section-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.help-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.help-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.help-card:hover {
+    border-color: #CBD5E0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.help-card-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+}
+
+.help-card-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.help-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.help-card-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.help-card-text {
+    flex: 1;
+}
+
+.help-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2D3748;
+    margin: 0 0 0.5rem 0;
+    line-height: 1.3;
+}
+
+.help-card-description {
+    font-size: 1rem;
+    color: #718096;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.help-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: #F7FAFC;
+    border-radius: 8px;
+    color: #2D3748;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.help-card-link:hover {
+    background: #EDF2F7;
+    color: #1A202C;
+    transform: scale(1.1);
+}
+
+.help-card-link svg {
+    transition: transform 0.3s ease;
+}
+
+.help-card-link:hover svg {
+    transform: translateX(2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .help-section-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        padding: 0 1rem;
+    }
+    
+    .help-heading {
+        font-size: 2.5rem;
+    }
+    
+    .help-card {
+        padding: 1.25rem;
+    }
+    
+    .help-card-content {
+        gap: 0.75rem;
+    }
+    
+    .help-card-image,
+    .help-card-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .help-card-title {
+        font-size: 1.1rem;
+    }
+    
+    .help-card-description {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .help-section {
+        padding: 3rem 0;
+    }
+    
+    .help-heading {
+        font-size: 2rem;
+    }
+    
+    .help-cta-button {
+        padding: 0.875rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    .help-card {
+        padding: 1rem;
+    }
+    
+    .help-card-image,
+    .help-card-icon {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* Editor Styles */
+.wp-block-acf-help-section {
+    border: 2px dashed #ccc;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.wp-block-acf-help-section .help-section-container {
+    max-width: none;
+    padding: 0;
+}
+
+/* Editor Preview Styles */
+.help-section.editor-preview {
+    border: 2px solid #0073aa;
+    border-radius: 8px;
+    position: relative;
+}
+
+.help-section.editor-preview::before {
+    content: 'Help Section Preview';
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    background: #0073aa;
+    color: white;
+    padding: 2px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.help-placeholder {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(0, 115, 170, 0.1);
+    border: 2px dashed #0073aa;
+    border-radius: 8px;
+    color: #0073aa;
+    font-style: italic;
+}
+
+.help-placeholder p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Live Preview Updates */
+.help-section.editor-preview .help-section-container {
+    transition: all 0.3s ease;
+}
+
+.help-section.editor-preview .help-heading,
+.help-section.editor-preview .help-card-title,
+.help-section.editor-preview .help-card-description {
+    transition: all 0.3s ease;
+}
+
+/* Update animation for live preview */
+.help-section.editor-preview.updated {
+    animation: helpUpdate 0.3s ease-in-out;
+}
+
+@keyframes helpUpdate {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.02);
+        box-shadow: 0 0 20px rgba(0, 115, 170, 0.3);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
